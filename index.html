@@ -319,6 +319,123 @@
                 transition: none !important
             }
         }
+
+        /* Keep the single-column layouts comfortable on narrow phones. */
+        @media (max-width: 600px) {
+            body {
+                font-size: 16px;
+                line-height: 1.55
+            }
+
+            .w {
+                padding-inline: 16px
+            }
+
+            nav {
+                align-items: flex-start;
+                gap: 12px;
+                padding-top: 12px;
+                padding-bottom: 12px
+            }
+
+            nav > strong {
+                font-size: .95rem
+            }
+
+            nav > span {
+                width: 100%;
+                display: grid !important;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px !important
+            }
+
+            nav .btn {
+                padding: 10px 12px;
+                font-size: .9rem
+            }
+
+            .hero .g {
+                gap: 24px;
+                padding-top: 32px;
+                padding-bottom: 32px
+            }
+
+            h1 {
+                font-size: clamp(2.1rem, 10vw, 3rem)
+            }
+
+            section {
+                padding: 36px 0
+            }
+
+            img {
+                max-width: min(100%, 340px)
+            }
+
+            dl div {
+                display: grid;
+                grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+                gap: 6px 12px;
+                align-items: start
+            }
+
+            dd {
+                overflow-wrap: anywhere
+            }
+
+            form {
+                padding: 16px;
+                gap: 10px
+            }
+
+            input,
+            textarea,
+            select {
+                min-height: 46px;
+                font-size: 16px
+            }
+
+            textarea {
+                min-height: 90px
+            }
+
+            form .btn {
+                width: 100%;
+                white-space: normal
+            }
+
+            .soc {
+                gap: 8px
+            }
+
+            .soc a {
+                padding: 8px 12px
+            }
+
+            .map {
+                min-height: 260px;
+                height: auto
+            }
+
+            footer {
+                padding: 30px 0
+            }
+        }
+
+        @media (max-width: 360px) {
+            nav > span {
+                grid-template-columns: 1fr
+            }
+
+            dl div {
+                grid-template-columns: 1fr;
+                gap: 2px
+            }
+
+            dd {
+                text-align: left
+            }
+        }
     </style>
 </head>
 
